@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Señales de alerta">
+  <rect width="400" height="340" rx="28" fill="#FCE8E8"/>
+  <circle cx="55" cy="55" r="15" fill="#C65353" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#C65353" opacity=".10"/>
+  <path d="M200 45l150 250H50z" fill="#fff" stroke="#D85B5B" stroke-width="12" stroke-linejoin="round"/><path d="M200 125v82" stroke="#D85B5B" stroke-width="17" stroke-linecap="round"/><circle cx="200" cy="244" r="10" fill="#D85B5B"/>
+</svg>

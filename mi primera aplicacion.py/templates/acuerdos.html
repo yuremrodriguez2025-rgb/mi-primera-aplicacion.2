@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Acuerdos para mejorar la convivencia escolar</h2>
+    <p class="parrafo-info">
+        Los acuerdos de convivencia son compromisos colectivos que nos ayudan a mantener un salón seguro, respetuoso y libre de acoso escolar. Cumplirlos cada día previene conflictos y fortalece el compañerismo:
+    </p>
+
+    <!-- Grupo 1 (Acuerdos 1 y 2) + Imagen 1 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <ol class="lista-acuerdos-detallada">
+                <li>
+                    <strong>1. Escuchar sin interrumpir:</strong>
+                    Cuando un compañero o docente habla, prestamos atención con respeto y esperamos nuestro turno. Escuchar activamente evita malentendidos y demuestra que la opinión de cada persona tiene valor.
+                </li>
+                <li>
+                    <strong>2. Cero burlas o apodos:</strong>
+                    Llamamos a cada quien por su nombre y evitamos comentarios hirientes, gestos de desprecio o etiquetas sobre la apariencia, forma de hablar o gustos de los demás. Lo que parece una broma puede lastimar profundamente.
+                </li>
+            </ol>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/acuerdos.svg') }}" alt="Acuerdos escolares">
+            <span class="pie-img">Normas de respeto diario</span>
+        </div>
+    </div>
+
+    <!-- Grupo 2 (Acuerdos 3 y 4) + Imagen 2 a la izquierda -->
+    <div class="contenido-flex fila-invertida seccion-espaciada">
+        <div class="texto">
+            <ol class="lista-acuerdos-detallada">
+                <li>
+                    <strong>3. Resolver los problemas hablando:</strong>
+                    Ante cualquier desacuerdo o enojo, elegimos el diálogo calmado en lugar de gritos, empujones o represalias. Si no logramos solucionarlo solos, pedimos apoyo oportuno a un maestro u orientador.
+                </li>
+                <li>
+                    <strong>4. Cuidar el salón y a todos:</strong>
+                    Respetamos las pertenencias ajenas, mantenemos limpio nuestro espacio de trabajo y velamos por la seguridad física y emocional de todo el grupo, sin permitir abusos ni daños materiales.
+                </li>
+            </ol>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/dialogo.svg') }}" alt="Diálogo y escucha activa">
+            <span class="pie-img">Diálogo y escucha activa</span>
+        </div>
+    </div>
+
+    <!-- Grupo 3 (Acuerdo 5) + Imagen 3 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <ol class="lista-acuerdos-detallada">
+                <li>
+                    <strong>5. Incluir y ayudar a todas y todos:</strong>
+                    Integramos a cualquier compañero en equipos de clase, juegos o actividades del descanso para que nadie se sienta aislado, y tendemos la mano a quien atraviesa un momento difícil.
+                </li>
+            </ol>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/inclusion.svg') }}" alt="Inclusión y apoyo mutuo">
+            <span class="pie-img">Inclusión y apoyo mutuo</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Escuela segura">
+  <rect width="400" height="340" rx="28" fill="#E5F5E9"/>
+  <circle cx="55" cy="55" r="15" fill="#3A7D5D" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#3A7D5D" opacity=".10"/>
+  <path d="M80 145l120-82 120 82v126H80z" fill="#fff" stroke="#3A7D5D" stroke-width="9" stroke-linejoin="round"/><path d="M175 271v-78h50v78" fill="#A7D8BD"/><path d="M111 165h42v39h-42zM247 165h42v39h-42z" fill="#BDE5F2"/><path d="M200 63V35" stroke="#3A7D5D" stroke-width="8"/><path d="M200 35l38 12-38 12" fill="#F4C95D"/>
+</svg>

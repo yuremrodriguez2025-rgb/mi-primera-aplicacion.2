@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Commitment — My Anti-Bullying Pledge</h2>
+
+    <!-- Bloque 1: Intro + Imagen 1 a la derecha -->
+    <div class="contenido-flex">
+        <div class="texto">
+            <p class="parrafo-info">
+                Stopping school bullying starts with a personal decision. Being an <strong>upstander</strong> instead of a bystander means refusing to laugh at insults, speaking up against exclusion, and supporting classmates who are being targeted.
+            </p>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/compromiso.svg') }}" alt="My Anti-Bullying Commitment">
+            <span class="pie-img">My Anti-Bullying Shield</span>
+        </div>
+    </div>
+
+    <!-- Bloque 2: Formulario + Imagen 2 a la izquierda -->
+    <div class="contenido-flex fila-invertida seccion-espaciada">
+        <div class="texto">
+            <p><strong>Make your personal pledge against bullying. Choose your commitment below:</strong></p>
+            
+            <form method="POST" action="{{ url_for('compromiso') }}" class="form-compromiso">
+                <label class="opcion-radio">
+                    <input type="radio" name="eleccion" value="no_callado" required
+                        {% if eleccion_usuario == 'no_callado' %}checked{% endif %}>
+                    <span><strong>"I no longer stay silent"</strong> — I will speak up when I witness bullying.</span>
+                </label>
+
+                <label class="opcion-radio">
+                    <input type="radio" name="eleccion" value="respeto" required
+                        {% if eleccion_usuario == 'respeto' %}checked{% endif %}>
+                    <span><strong>"I choose respect and empathy"</strong> — I will never mock, label, or humiliate others.</span>
+                </label>
+
+                <label class="opcion-radio">
+                    <input type="radio" name="eleccion" value="apoyo" required
+                        {% if eleccion_usuario == 'apoyo' %}checked{% endif %}>
+                    <span><strong>"I include and support others"</strong> — I will help isolated classmates and seek adult help.</span>
+                </label>
+
+                <button type="submit" class="btn">Confirm My Commitment</button>
+            </form>
+
+            {% if mensaje_respuesta %}
+            <div class="caja-resultado">
+                <p class="etiqueta-resultado">Official Pledge Confirmed:</p>
+                <p class="mensaje-final">“{{ mensaje_respuesta }}”</p>
+            </div>
+            {% endif %}
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/upstander.svg') }}" alt="Be an Active Upstander">
+            <span class="pie-img">Be an Active Upstander</span>
+        </div>
+    </div>
+
+    <!-- Bloque 3: Dato clave + Imagen 3 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <div class="caja-aviso" style="margin-top: 0;">
+                <strong>Why your pledge matters:</strong> Research shows that when peers intervene or refuse to encourage bullying, more than half of bullying situations stop within seconds.
+            </div>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/hands_unity.svg') }}" alt="Unity and Mutual Respect">
+            <span class="pie-img">Unity &amp; Mutual Respect</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

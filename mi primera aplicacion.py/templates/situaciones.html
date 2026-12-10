@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Situaciones y Tipos de Bullying</h2>
+    <p class="parrafo-info">
+        Identificar cuándo está ocurriendo una situación de acoso escolar es el primer paso para detenerlo. El bullying se manifiesta de distintas maneras:
+    </p>
+
+    <!-- Bloque 1: Verbal y Exclusión + Imagen 1 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <ul class="lista-situaciones">
+                <li>
+                    <strong>Bullying verbal:</strong> Cuando estás en un salón y se empiezan a burlar de ti o de alguien, poniendo apodos hirientes, insultando o haciendo comentarios humillantes.
+                </li>
+                <li>
+                    <strong>Exclusión social:</strong> Cuando un compañero es excluido intencionalmente de algún equipo, grupo de trabajo o actividad para aislarlo de los demás.
+                </li>
+            </ul>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/situaciones.svg') }}" alt="Situaciones de bullying">
+            <span class="pie-img">Señales de alerta en el aula</span>
+        </div>
+    </div>
+
+    <!-- Bloque 2: Ciberbullying y Físico + Imagen 2 a la izquierda -->
+    <div class="contenido-flex fila-invertida seccion-espaciada">
+        <div class="texto">
+            <ul class="lista-situaciones">
+                <li>
+                    <strong>Ciberbullying (acoso digital):</strong> Cuando un compañero recibe mensajes ofensivos, amenazas, rumores o difusión de fotos sin permiso por redes sociales o chats.
+                </li>
+                <li>
+                    <strong>Bullying físico y material:</strong> Empujones, golpes, zancadillas, así como esconder, dañar o robar las pertenencias escolares de otro estudiante.
+                </li>
+            </ul>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/ciberacoso.svg') }}" alt="Prevención del ciberbullying">
+            <span class="pie-img">Prevención del ciberbullying</span>
+        </div>
+    </div>
+
+    <!-- Bloque 3: Diferencia entre conflicto y bullying + Imagen 3 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <div class="caja-aviso" style="margin-top: 0;">
+                <strong>¿Cómo diferenciar un conflicto de bullying?</strong> Un conflicto es un desacuerdo puntual entre iguales; el bullying es una agresión <em>intencional, repetitiva</em> y existe un desequilibrio de poder hacia quien la sufre.
+            </div>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/exclusion.svg') }}" alt="Detener la exclusión social">
+            <span class="pie-img">Detener la exclusión social</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

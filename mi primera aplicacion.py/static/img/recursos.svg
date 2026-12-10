@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Recursos de apoyo">
+  <rect width="400" height="340" rx="28" fill="#E8F4FF"/>
+  <circle cx="55" cy="55" r="15" fill="#3479A8" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#3479A8" opacity=".10"/>
+  <circle cx="200" cy="150" r="100" fill="#fff" stroke="#3479A8" stroke-width="9"/><path d="M200 90v120M140 150h120" stroke="#43A77A" stroke-width="24" stroke-linecap="round"/><path d="M95 275h210" stroke="#A9C9DF" stroke-width="12" stroke-linecap="round"/>
+</svg>

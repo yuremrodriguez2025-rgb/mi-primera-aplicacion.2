@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Compromiso anti-bullying">
+  <rect width="400" height="340" rx="28" fill="#E7F5FF"/>
+  <circle cx="55" cy="55" r="15" fill="#2878A8" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#2878A8" opacity=".10"/>
+  <path d="M200 45l112 42v78q0 93-112 145Q88 258 88 165V87z" fill="#fff" stroke="#2878A8" stroke-width="10"/><path d="M150 168l34 34 69-76" fill="none" stroke="#42A477" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Recursos, Orientación y Líneas de Apoyo</h2>
+
+    <!-- Bloque 1: Introducción + Imagen 1 a la derecha -->
+    <div class="contenido-flex">
+        <div class="texto">
+            <p class="parrafo-info">
+                Si vives acoso escolar o sabes de alguien que lo sufre, pedir ayuda no es acusar, es proteger tu integridad y la de tus compañeros. Guarda evidencia (mensajes o fechas) y acude a instancias confiables.
+            </p>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/recursos.svg') }}" alt="Recursos y ayuda">
+            <span class="pie-img">Red de apoyo inmediato</span>
+        </div>
+    </div>
+
+    <!-- Bloque 2: Apoyo escolar y SEP + Imagen 2 a la izquierda -->
+    <div class="contenido-flex fila-invertida seccion-espaciada">
+        <div class="texto">
+            <ul class="lista-recursos">
+                <li>
+                    <strong>Apoyo dentro de tu escuela (SEP):</strong> Habla con tu tutor, orientador educativo, trabajo social o repórtalo en el buzón escolar y con el Comité de Convivencia Escolar.
+                </li>
+                <li>
+                    <strong>Línea contra el Acoso Escolar (SEP):</strong> <span class="telefono">800 11 22 676</span> — Asesoría y canalización de casos de violencia escolar.
+                </li>
+            </ul>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/orientacion.svg') }}" alt="Acompañamiento y orientación">
+            <span class="pie-img">Acompañamiento y orientación</span>
+        </div>
+    </div>
+
+    <!-- Bloque 3: Líneas 24/7 y Emergencias + Imagen 3 a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <ul class="lista-recursos">
+                <li>
+                    <strong>Línea de la Vida:</strong> <span class="telefono">800 911 2000</span> — Orientación gratuita, confidencial y apoyo emocional las 24 horas.
+                </li>
+                <li>
+                    <strong>SAPTEL Cruz Roja:</strong> <span class="telefono">800 911 2000</span> / <span class="telefono">55 5259 8121</span> — Atención y apoyo psicológico profesional.
+                </li>
+                <li class="emergencia">
+                    <strong>Emergencia inmediata:</strong> Si existe riesgo físico o peligro inmediato marca al <span class="telefono">911</span>.
+                </li>
+            </ul>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/linea_ayuda.svg') }}" alt="Atención confidencial 24/7">
+            <span class="pie-img">Atención confidencial 24/7</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="tarjeta">
+    <h2>Alto al Bullying</h2>
+
+    <!-- Bloque 1: Imagen principal a la derecha -->
+    <div class="contenido-flex">
+        <div class="texto">
+            <p class="destacado">“El respeto comienza conmigo”</p>
+            <p>
+                Para todas esas personas que sufren de bullying: 
+                <strong>¡NO están solos! Busca orientación.</strong>
+            </p>
+            <p class="parrafo-info">
+                El <strong>acoso escolar (bullying)</strong> es cualquier forma de maltrato psicológico, verbal, físico o digital producido entre estudiantes de forma reiterada. No es un juego ni algo que deba ignorarse: afecta la autoestima, el rendimiento escolar y el bienestar emocional de quienes lo padecen.
+            </p>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/convivencia.svg') }}" alt="Convivencia y respeto escolar">
+        </div>
+    </div>
+
+    <!-- Bloque 2: Segunda imagen a la izquierda, texto y botones a la derecha -->
+    <div class="contenido-flex fila-invertida seccion-espaciada">
+        <div class="texto">
+            <p class="parrafo-info">
+                Construir una escuela libre de violencia es tarea de toda la comunidad educativa. Cuando alzamos la voz y apoyamos a nuestros compañeros, rompemos el ciclo del silencio y creamos un espacio de confianza.
+            </p>
+            <div class="botones-accion">
+                <a href="{{ url_for('acuerdos') }}" class="btn">Ver Acuerdos</a>
+                <a href="{{ url_for('situaciones') }}" class="btn btn-secundario">Identificar Señales</a>
+                <a href="{{ url_for('recursos') }}" class="btn btn-alerta">Pedir Ayuda</a>
+            </div>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/empatia.svg') }}" alt="Empatía con cada compañero">
+            <span class="pie-img">Empatía con cada compañero</span>
+        </div>
+    </div>
+
+    <!-- Bloque 3: Pilares + Tercera imagen a la derecha -->
+    <div class="contenido-flex seccion-espaciada">
+        <div class="texto">
+            <div class="grid-info-vertical">
+                <div class="mini-card">
+                    <h3>Prevención</h3>
+                    <p>Fomentar la empatía, el diálogo y el respeto a las diferencias dentro y fuera del aula.</p>
+                </div>
+                <div class="mini-card">
+                    <h3>Detección</h3>
+                    <p>Reconocer a tiempo burlas constantes, exclusión social o agresiones en redes sociales.</p>
+                </div>
+                <div class="mini-card">
+                    <h3>Acción</h3>
+                    <p>No ser espectador pasivo: acompañar a la víctima y reportar con docentes o autoridades.</p>
+                </div>
+            </div>
+        </div>
+        <div class="imagen imagen-flotante">
+            <img src="{{ url_for('static', filename='img/escuela_segura.svg') }}" alt="Entorno escolar seguro">
+            <span class="pie-img">Entorno escolar seguro</span>
+        </div>
+    </div>
+</section>
+{% endblock %}

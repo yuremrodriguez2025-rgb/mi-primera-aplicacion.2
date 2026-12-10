@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Inclusión">
+  <rect width="400" height="340" rx="28" fill="#E5F4F1"/>
+  <circle cx="55" cy="55" r="15" fill="#268C7B" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#268C7B" opacity=".10"/>
+  <circle cx="200" cy="105" r="37" fill="#E8B58E"/><circle cx="112" cy="142" r="31" fill="#C98B68"/><circle cx="288" cy="142" r="31" fill="#F0C9A5"/><path d="M143 270q4-105 57-105t57 105M65 270q5-83 47-83t47 83M241 270q5-83 47-83t47 83" fill="#55B6A4"/><path d="M150 210q50 40 100 0" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>

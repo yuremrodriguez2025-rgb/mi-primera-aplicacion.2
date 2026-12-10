@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Defensor activo">
+  <rect width="400" height="340" rx="28" fill="#FFF1DE"/>
+  <circle cx="55" cy="55" r="15" fill="#C27B32" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#C27B32" opacity=".10"/>
+  <circle cx="200" cy="92" r="40" fill="#E9B98F"/><path d="M120 275q5-130 80-130t80 130" fill="#E7A84E"/><path d="M150 205l-48-45M250 205l48-45" stroke="#E9B98F" stroke-width="22" stroke-linecap="round"/><path d="M170 100q30 22 60 0" fill="none" stroke="#76513B" stroke-width="5" stroke-linecap="round"/><path d="M180 35l20-18 20 18" fill="none" stroke="#C27B32" stroke-width="7" stroke-linecap="round"/>
+</svg>

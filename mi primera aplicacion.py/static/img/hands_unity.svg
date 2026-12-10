@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Unidad y respeto">
+  <rect width="400" height="340" rx="28" fill="#EAF7EF"/>
+  <circle cx="55" cy="55" r="15" fill="#3D8B61" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#3D8B61" opacity=".10"/>
+  <path d="M75 175l75-65 50 42 50-42 75 65-45 75-80-42-80 42z" fill="#fff" stroke="#3D8B61" stroke-width="9" stroke-linejoin="round"/><path d="M145 160l55 45 55-45M120 205l40 32M280 205l-40 32" fill="none" stroke="#E6B18B" stroke-width="20" stroke-linecap="round"/><path d="M200 95c-22-35-72-12-58 23 10 25 58 51 58 51s48-26 58-51c14-35-36-58-58-23z" fill="#E97878"/>
+</svg>

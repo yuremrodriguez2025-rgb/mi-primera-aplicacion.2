@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Ciberacoso">
+  <rect width="400" height="340" rx="28" fill="#E8F0FF"/>
+  <circle cx="55" cy="55" r="15" fill="#4569A8" opacity=".12"/>
+  <circle cx="345" cy="285" r="24" fill="#4569A8" opacity=".10"/>
+  <rect x="110" y="45" width="180" height="245" rx="25" fill="#fff" stroke="#4569A8" stroke-width="10"/><rect x="128" y="72" width="144" height="175" rx="8" fill="#DCE8FF"/><circle cx="200" cy="268" r="8" fill="#4569A8"/><path d="M155 130h90M155 165h60" stroke="#7897D0" stroke-width="10" stroke-linecap="round"/><path d="M230 195l18 18 34-40" fill="none" stroke="#45A47B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
